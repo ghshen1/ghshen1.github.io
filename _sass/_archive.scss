@@ -45,7 +45,16 @@
 
 @include breakpoint($x-large) {
   #main:has(> .archive > .publication-index) {
-    max-width: 1380px;
+    max-width: 1600px;
+  }
+
+  .publication-brief {
+    letter-spacing: clamp(-0.026em, calc(0.25vw - 4px), 0px);
+  }
+
+  .publication-venue {
+    display: inline-block;
+    max-width: 100%;
   }
 }
 
@@ -100,10 +109,6 @@
   color: #555e63;
 }
 
-@media (min-width: 80em) and (max-width: 85em) {
-  .publication-brief { letter-spacing: -0.026em; }
-}
-
 .publication-year {
   font-variant-numeric: tabular-nums;
 }
@@ -115,6 +120,10 @@
 
 .publication-citation, .publication-key, .publication-paper {
   display: none;
+}
+
+#show-publication-citations:not(:checked) ~ .publication-list .publication-body {
+  text-wrap: pretty;
 }
 
 #show-publication-citations:checked {

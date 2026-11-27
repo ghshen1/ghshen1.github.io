@@ -10,16 +10,19 @@
 {% if post.title contains '(Preprint)' or post.collection == 'preprints' or post.path contains '/preprints/' %}
   {% assign preprint = true %}
   {% assign venue = 'Preprint' %}
-  {% if paper contains 'arxiv.org/abs/' %}{% assign venue = 'arXiv preprint' %}{% endif %}
+  {% if paper contains 'arxiv.org/abs/' %}
+    {% assign venue = 'arXiv preprint' %}
+  {% elsif paper contains 'ssrn.com/' %}
+    {% assign venue = 'SSRN preprint' %}
+  {% endif %}
 {% endif %}
-{% assign short_venue = site.data.venue_abbreviations[venue] %}
 <li{% if citation != empty %} class="has-citation"{% endif %}>
   <span class="publication-year">{{ post.publication_year | default: year }}</span>
   <div class="publication-body">
     <span class="publication-brief">
       {% if paper != empty %}<a href="{{ paper | escape_once }}">{{ title }}</a>{% else %}{{ title }}{% endif %}
       {% if venue %}
-        <span class="publication-venue"> · <i>{% if short_venue %}<abbr title="{{ venue | escape_once }}">{{ short_venue }}</abbr>{% else %}{{ venue | escape_once }}{% endif %}</i></span>
+        <span class="publication-venue"> · <i>{{ venue | escape_once }}</i></span>
       {% endif %}
     </span>
     {% if citation != empty %}
