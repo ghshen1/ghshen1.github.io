@@ -3,6 +3,7 @@ title: "(Preprint)Deep Quantile Regression: Mitigating the Curse of Dimensionali
 collection: publications
 permalink: /publication/22AISTATS
 date: 1999-01-06
+publication_year: 2022
 venue: 'AISTATS 2023'
 #link: 'https://arxiv.org/abs/2107.04907'
 #paperurl: 'https://arxiv.org/abs/2107.04907'

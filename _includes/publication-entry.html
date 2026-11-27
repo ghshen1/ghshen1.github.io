@@ -1,0 +1,41 @@
+{% assign title = post.title | remove_first: '(Preprint)' | strip | escape_once %}
+{% assign year = post.date | date: '%Y' %}
+{% assign citation = post.citation | strip %}
+{% assign paper = post.link | strip %}
+{% assign pdf = post.paperurl | strip %}
+{% assign code = post.code | strip %}
+{% assign github = post.github | strip %}
+{% assign venue = post.venue %}
+{% assign preprint = false %}
+{% if post.title contains '(Preprint)' or post.collection == 'preprints' or post.path contains '/preprints/' %}
+  {% assign preprint = true %}
+  {% assign venue = 'Preprint' %}
+  {% if paper contains 'arxiv.org/abs/' %}{% assign venue = 'arXiv preprint' %}{% endif %}
+{% endif %}
+{% assign short_venue = site.data.venue_abbreviations[venue] %}
+<li{% if citation != empty %} class="has-citation"{% endif %}>
+  <span class="publication-year">{{ post.publication_year | default: year }}</span>
+  <div class="publication-body">
+    <span class="publication-brief">
+      {% if paper != empty %}<a href="{{ paper | escape_once }}">{{ title }}</a>{% else %}{{ title }}{% endif %}
+      {% if venue %}
+        <span class="publication-venue"> · <i>{% if short_venue %}<abbr title="{{ venue | escape_once }}">{{ short_venue }}</abbr>{% else %}{{ venue | escape_once }}{% endif %}</i></span>
+      {% endif %}
+    </span>
+    {% if citation != empty %}
+      <span class="publication-citation">
+        {{ citation }}
+        {% if preprint %}<i>Preprint.</i>{% endif %}
+      </span>
+    {% endif %}
+    {% if paper != empty or pdf != empty or code != empty or github != empty %}
+      <span class="publication-resources">
+        {% if paper != empty and citation != empty %}<a class="publication-resource publication-paper" href="{{ paper | escape_once }}" aria-label="Paper: {{ title }}">Paper</a>{% endif %}
+        {% if pdf != empty %}<a class="publication-resource" href="{{ pdf | escape_once }}" aria-label="PDF: {{ title }}">PDF</a>{% endif %}
+        {% if code != empty %}<a class="publication-resource" href="{{ code | escape_once }}" aria-label="Code: {{ title }}">Code</a>{% endif %}
+        {% if github != empty %}<a class="publication-resource" href="{{ github | escape_once }}" aria-label="GitHub: {{ title }}">GitHub</a>{% endif %}
+      </span>
+    {% endif %}
+    {% if post.abstract %}<details><summary>Abstract</summary>{{ post.abstract }}</details>{% endif %}
+  </div>
+</li>

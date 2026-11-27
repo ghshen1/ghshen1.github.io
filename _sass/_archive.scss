@@ -12,6 +12,10 @@
   @include breakpoint($large) {
     @include span(10 of 12 last);
     @include prefix(0.5 of 12);
+
+    &:has(> .publication-index) {
+      padding-left: 1.5rem;
+    }
   }
 
   a {
@@ -36,6 +40,130 @@
 
   + .list__item .archive__item-title {
     margin-top: 0.5em;
+  }
+}
+
+@include breakpoint($x-large) {
+  #main:has(> .archive > .publication-index) {
+    max-width: 1380px;
+  }
+}
+
+.publication-index {
+  font-size: 18px;
+  line-height: 1.45;
+
+  label {
+    display: inline-block;
+    margin: 0;
+    font: inherit;
+    vertical-align: middle;
+  }
+
+  input[type="checkbox"] {
+    margin: 0 0.25em 0 0;
+    vertical-align: middle;
+    accent-color: #265e73;
+  }
+}
+
+.publication-list {
+  margin: 0.75em 0 1.3em;
+  padding: 0;
+  list-style: none;
+
+  @include breakpoint($x-large) {
+    margin-inline: -2.1em -0.65em;
+  }
+
+  > li {
+    display: grid;
+    grid-template-columns: 2.75em minmax(0, 1fr);
+    margin: 0;
+    padding: 0.23em 0;
+    overflow-wrap: anywhere;
+  }
+
+  a {
+    color: #265e73;
+    text-decoration-color: #a7bdc5;
+    text-underline-offset: 0.14em;
+
+    &:hover, &:focus {
+      color: #194653;
+      text-decoration-color: currentColor;
+    }
+  }
+}
+
+.publication-year, .publication-venue, .publication-key {
+  color: #555e63;
+}
+
+@media (min-width: 80em) and (max-width: 85em) {
+  .publication-brief { letter-spacing: -0.026em; }
+}
+
+.publication-year {
+  font-variant-numeric: tabular-nums;
+}
+
+.publication-resource {
+  margin-left: 0.25em;
+  font-size: 0.9em;
+}
+
+.publication-citation, .publication-key, .publication-paper {
+  display: none;
+}
+
+#show-publication-citations:checked {
+  ~ .publication-key {
+    display: block;
+    margin: 0.5em 0;
+    font-size: 0.9em;
+  }
+
+  ~ .publication-list {
+    margin-inline: 0;
+
+    > li { padding-block: 0.8em; }
+    > li + li { border-top: 1px solid #d9e0e3; }
+
+    .has-citation {
+      display: block;
+
+      .publication-year, .publication-brief { display: none; }
+
+      .publication-body {
+        display: grid;
+        gap: 0.3em 1.4em;
+        align-items: baseline;
+      }
+
+      .publication-citation {
+        display: block;
+        padding-inline-start: 1.2em;
+        text-indent: -1.2em;
+        line-height: 1.55;
+      }
+
+      .publication-resources {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.15em 0.65em;
+        padding-inline-start: 1.2em;
+      }
+
+      .publication-paper { display: inline; }
+      .publication-resource { margin: 0; }
+      details { grid-column: 1 / -1; }
+
+      @include breakpoint($medium) {
+        .publication-body { grid-template-columns: minmax(0, 1fr) 7.6em; }
+        .publication-resources { padding-inline-start: 0; }
+      }
+    }
   }
 }
 

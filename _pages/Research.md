@@ -4,17 +4,19 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-(Equal contribution <sup> # </sup>, Corresponding authors*.)
-
-{% include base_path %}
-{% for post in site.publications reversed %}
-  {% include archive-single1.html %}
-{% endfor %}
-
-
-{% for post in site.preprints reversed %}
-  {% include archive-single1.html %}
-{% endfor %}
+<div class="publication-index">
+  <input type="checkbox" id="show-publication-citations" aria-controls="publication-list">
+  <label for="show-publication-citations">Show full citations</label>
+  <p class="publication-key"><sup>#</sup> Equal contribution. <sup>*</sup> Corresponding author.</p>
+  <ul id="publication-list" class="publication-list">
+    {% for post in site.publications reversed %}
+      {% include publication-entry.html %}
+    {% endfor %}
+    {% for post in site.preprints reversed %}
+      {% include publication-entry.html %}
+    {% endfor %}
+  </ul>
+</div>
 
 - - -
 
