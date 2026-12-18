@@ -29,6 +29,10 @@ Openings are available for undergrad interns/student helpers and research assist
 ---
 
 News:
+* 2026-12-18: Our [paper on deep nonparametric regression](https://doi.org/10.1214/23-AOS2266) has been selected for the *2026 ICCM Distinguished Paper Award*.
+
+* 2026-12-17: Our paper titled [Suppress or Relearn? Feature Geometry for Robustness to Spurious Correlations](https://openreview.net/forum?id=IO06XJvfI8), co-authored with Ruizhi Deng, has been accepted by *ICLR 2027*.
+
 * 2026-06-30: I am delighted to have received the funding for the Early Career Scheme from Hong Kong [Research Grants Council](https://www.ugc.edu.hk/eng/rgc/) as Principal Investigator (PI). The title of our project is "Symmetries in Deep Learning with Applications to Optimization and Communication-Efficient Distributed Learning".
 
 * 2026-03-09: Our paper titled [Generative Semi-Supervised Classification](https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-20/issue-1/Generative-semi-supervised-classification/10.1214/26-EJS2507.full), co-authored with Tong Wang, Shanshan Song, Jian Huang, and Yuanyuan Lin, has been accepted by *Electronic Journal of Statistics*.
