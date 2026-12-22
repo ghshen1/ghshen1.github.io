@@ -36,6 +36,4 @@ If you wish to disable cookies, you may do so through your web browser options. 
 
 #### Visitor statistics
 
-The [visitor map on the homepage](/) uses [MapMyVisitors](https://mapmyvisitors.com/b/policy). When your browser loads the map, MapMyVisitors receives your IP address and uses it to estimate your location. The map displays approximate visitor locations and a running count of homepage views.
-
 I use [GoatCounter](https://www.goatcounter.com/help/privacy) to see how often people visit each page and where visits come from. The dashboard is private. This site uses aggregate statistics and has individual pageview storage turned off.

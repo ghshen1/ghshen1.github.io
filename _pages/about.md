@@ -24,10 +24,6 @@ Openings are available for undergrad interns/student helpers and research assist
 
 ---
 
-<a href="https://mapmyvisitors.com/web/1ca6q" title="Homepage visitor statistics"><img src="https://mapmyvisitors.com/map.png?cl=ffffff&amp;w=300&amp;t=tt&amp;d=8b9MeeCqzw1WgWkfP_olijCRCTG4bT6Q7W4CqoZMKZI&amp;co=1e518f" width="300" height="158" alt="World map of homepage visits and total pageviews" referrerpolicy="origin"></a>
-
----
-
 News:
 * 2026-12-18: The [International Congress of Chinese Mathematicians](https://iccm.simis.cn/iccm2026/site/) has selected our [paper on deep nonparametric regression](https://doi.org/10.1214/23-AOS2266) for its *2026 Distinguished Paper Award* (若琳奖).
 
