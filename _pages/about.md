@@ -24,7 +24,7 @@ Openings are available for undergrad interns/student helpers and research assist
 
 ---
 
-<a href='https://clustrmaps.com/site/1bqss'  title='Visit tracker'><img src='//clustrmaps.com/map_v2.png?cl=ffffff&w=300&t=tt&d=GsvWNzRl5r8DoRdWKfjOWXDZrRGYfPHdhtlcaHLoIoc&co=1e518f&ct=ffffff'/></a>
+<a href="https://mapmyvisitors.com/web/1ca6q" title="Homepage visitor statistics"><img src="https://mapmyvisitors.com/map.png?cl=ffffff&amp;w=300&amp;t=tt&amp;d=8b9MeeCqzw1WgWkfP_olijCRCTG4bT6Q7W4CqoZMKZI&amp;co=1e518f" width="300" height="158" alt="World map of homepage visits and total pageviews" referrerpolicy="origin"></a>
 
 ---
 
