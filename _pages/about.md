@@ -10,7 +10,13 @@ redirect_from:
 
 Welcome to my homepage! 
 
-I am currently an Assistant Professor at the [Department of Applied Mathematics](https://www.polyu.edu.hk/ama/) of [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/). My research interests lie in statistical machine learning and nonparametric statistics, focusing on the foundations of deep learning, including generalization (network complexity), approximation, and optimization. I have recently also been interested in the theory and application of LLM and Foundation Models.
+I am an Assistant Professor in the [Department of Applied Mathematics](https://www.polyu.edu.hk/ama/) at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/).
+
+My research interests lie in statistical machine learning and nonparametric statistics, with a particular focus on the statistical foundations of deep learning. My work spans neural network approximation, complexity, and generalization, as well as deep learning methods for nonparametric regression and distribution estimation.
+
+More recently, I have become interested in understanding how the underlying structures of data and models shape the learning process and give rise to different inductive biases. My current interests also include symmetries in neural network parameter spaces and the theory and applications of large language models (LLMs) and other foundation models.
+
+I am also interested in the interplay between machine learning and operations management.
 
 
 [A Brochure with detailed information can be downloaded here for PhD applications.](http://ghshen1.github.io/files/PhDRecruitment.pdf) Please have a look at the brochure and feel free to email your **CV and transcript** to me if you are interested in my research.
