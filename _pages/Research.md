@@ -33,24 +33,28 @@ accepted_papers:
 
 Research Grants
 ======
-* RGC-ECS 25309326, awarded by the Hong Kong Research Grants Council, 2027-2029, Principal Investigator. Amount: HKD 383,191.
-    + Title: Symmetries in Deep Learning with Applications to Optimization and Communication-Efficient Distributed Learning
-      
-* RGC-GRF 15305523, awarded by the Hong Kong Research Grants Council, 2023-2025, Principal Investigator. Amount: HKD 661,347.
-    + Title: On differentiable neural networks: generalization, approximation, and applications to
-nonparametric gradient estimation
 
-* MOST National Key R&D Program, awarded by the Ministry of Science and Technology of the People's Republic of China, Co-Investigator.
-    + Title: Deep Learning-Driven Big Data Association Analysis: Methods, Theories and Applications.
+<ul>
+  {% for grant in site.data.research.grants %}
+    <li>
+      {{ grant.name | escape_once }}, awarded by the {{ grant.funder | escape_once }},{% if grant.years %} {{ grant.years | replace: "–", "-" }},{% endif %} {{ grant.role }}.{% if grant.amount %} Amount: {{ grant.amount }}.{% endif %}
+      <ul><li>Title: {{ grant.title | escape_once }}</li></ul>
+    </li>
+  {% endfor %}
+</ul>
 
 Honors
 ======
-* 2024 Junior Researcher Award Honorable Mention of ICSA China Conference
-* 2024 John Aitchison Prize in Statistics
-* 2023 Itarle Scholarship
-* 2017 National Scholarship, China
-* 2016 1st Prize in The Chinese Mathematics Competitions
-* 2015 1st Prize in The Chinese Mathematics Competitions
+
+<ul>
+  {% for honor in site.data.research.honors %}
+    {% unless honor.cv_only %}
+      <li style="word-break: keep-all">
+        {{ honor.year }} {{ honor.name | escape_once }}{% if honor.paper %}&nbsp;·&nbsp;<a href="{{ honor.paper | escape_once }}" aria-label="Award-winning paper">Paper</a>{% endif %}
+      </li>
+    {% endunless %}
+  {% endfor %}
+</ul>
 
 Service
 ======
@@ -72,24 +76,9 @@ Reviewer for
 
 Invited Talks
 ======
-* Joint Conference on Statistics and Data science in China 2026, July 2026; Guiyang, China
-* Institute of Mathematical Statistics Asia Pacific Rim Meeting 2026, June 2026; Hong Kong SAR, China
-* International Conference on Frontiers of Data Science, May 2026; Hangzhou, China
-* FBA-APAEM Joint Seminar Series, March 2026; Faculty of Business Administration, University of Macau
-* Gouxionghui, December 2025;
-* Econometrics and Statistics (EcoSta2025), August 2025; Tokyo, Japan
-* Joint Conference on Statistics and Data science in China 2025, July 2025; Hangzhou, China
-* ICSA China Conference, June 2025; Zhuhai, China
-* 13th National Conference on Probability and Statistics, November 2025; Xiamen, China
-* Math Machine Learning Seminar(Online), MPI MIS + UCLA, August 2024;
-* Joint Conference on Statistics and Data science in China 2024, July 2024; Kunming, China
-* ICSA China Conference 2024; Wuhan, China
-* 2nd China Youth Statistician Forum, April 2024; Xuzhou, China
-* School of STAT, ECNU, April 2024; Shanghai, China
-* IMS-APRM 2024, January 2024; Melbourn, Australia
-* Symposium on Data Science and Risk Analytics 2023 cum CUHK 60th Anniversary Alumni Homecoming, December 2023; Hong Kong SAR, China
-* 9th National Forum for Young Statisticians at SUFE, December 2023; Shanghai, China
-* EcoSta 2023, August 2023; Tokyo, Japan
-* JCSDS 2023, July 2023; Beijing, China
-* ICSA International, July 2023; Hong Kong SAR, China
-* ICSA China, June 2023; Chengdu, China
+
+<ul>
+  {% for talk in site.data.research.talks %}
+    <li>{{ talk.title | escape_once }}{% if talk.month %}, {{ talk.month }}{% endif %} {{ talk.year }}{% if talk.location %} · {{ talk.location | escape_once }}{% endif %}</li>
+  {% endfor %}
+</ul>

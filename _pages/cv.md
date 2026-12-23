@@ -5,28 +5,6 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
-honors:
-  - [2025, "Best Teacher Award of AMA, The HK PolyU"]
-  - [2024, "Junior Researcher Award Honorable Mention of ICSA China Conference"]
-  - [2024, "John Aitchison Prize in Statistics"]
-  - [2023, "Itarle Scholarship"]
-  - [2017, "National Scholarship, China"]
-  - [2016, "1st Prize in The Chinese Mathematics Competitions"]
-  - [2015, "1st Prize in The Chinese Mathematics Competitions"]
-talks:
-  - ["Nov 2024", "13th National Conference on Probability and Statistics", "Xiamen, China"]
-  - ["Aug 2024", "Math Machine Learning Seminar (Online)", "MPI MIS + UCLA"]
-  - ["Jul 2024", "JCSDS 2024", "Kunming, China"]
-  - ["2024", "ICSA China Conference 2024", "Wuhan, China"]
-  - ["Apr 2024", "2nd China Youth Statistician Forum", "Xuzhou, China"]
-  - ["Apr 2024", "School of STAT, ECNU", "Shanghai, China"]
-  - ["Jan 2024", "IMS-APRM 2024", "Melbourne, Australia"]
-  - ["Dec 2023", "Symposium on Data Science and Risk Analytics 2023 cum CUHK 60th Anniversary Alumni Homecoming", "Hong Kong SAR, China"]
-  - ["Dec 2023", "9th National Forum for Young Statisticians at SUFE", "Shanghai, China"]
-  - ["Aug 2023", "EcoSta 2023", "Tokyo, Japan"]
-  - ["Jul 2023", "JCSDS 2023", "Beijing, China"]
-  - ["Jul 2023", "ICSA International", "Hong Kong SAR, China"]
-  - ["Jun 2023", "ICSA China", "Chengdu, China"]
 ---
 {% include base_path %}
 
@@ -117,18 +95,17 @@ talks:
   <section aria-labelledby="research-grants">
     <h2 id="research-grants">Research Grants</h2>
     <ul class="cv-columns cv-grants">
-      <li>
-        <div class="cv-role"><strong>RGC-GRF 15305523</strong> <span>2023–2025</span></div>
-        <div class="cv-note">Principal Investigator · HKD 661,347</div>
-        <p>On differentiable neural networks: generalization, approximation, and applications to nonparametric gradient estimation</p>
-        <div class="cv-note">Hong Kong Research Grants Council</div>
-      </li>
-      <li>
-        <strong>MOST National Key R&amp;D Program</strong>
-        <div class="cv-note">Co-Investigator</div>
-        <p>Deep Learning-Driven Big Data Association Analysis: Methods, Theories and Applications.</p>
-        <div class="cv-note">Ministry of Science and Technology of the People's Republic of China</div>
-      </li>
+      {% for grant in site.data.research.grants %}
+        <li>
+          <div class="cv-role">
+            <strong>{{ grant.name | escape_once }}</strong>
+            {% if grant.years %}<span>{{ grant.years }}</span>{% endif %}
+          </div>
+          <div class="cv-note">{{ grant.role }}{% if grant.amount %} · {{ grant.amount }}{% endif %}</div>
+          <p>{{ grant.title | escape_once }}</p>
+          <div class="cv-note">{{ grant.funder | escape_once }}</div>
+        </li>
+      {% endfor %}
     </ul>
   </section>
 
@@ -136,8 +113,11 @@ talks:
     <section aria-labelledby="honors">
       <h2 id="honors">Honors</h2>
       <ul class="cv-honors">
-        {% for honor in page.honors %}
-          <li><span class="cv-date">{{ honor[0] }}</span> <span>{{ honor[1] | escape_once }}</span></li>
+        {% for honor in site.data.research.honors %}
+          <li>
+            <span class="cv-date">{{ honor.year }}</span>
+            <span style="word-break: keep-all">{{ honor.name | escape_once }}{% if honor.paper %}&nbsp;·&nbsp;<a href="{{ honor.paper | escape_once }}" aria-label="Award-winning paper">Paper</a>{% endif %}</span>
+          </li>
         {% endfor %}
       </ul>
     </section>
@@ -163,11 +143,11 @@ talks:
   <section aria-labelledby="invited-talks">
     <h2 id="invited-talks">Invited Talks</h2>
     <ul class="cv-talks">
-      {% for talk in page.talks %}
+      {% for talk in site.data.research.talks %}
         <li>
-          <span class="cv-date">{{ talk[0] }}</span>
-          <span>{{ talk[1] | escape_once }}</span>
-          <span class="cv-location">{{ talk[2] | escape_once }}</span>
+          <span class="cv-date">{% if talk.month %}{{ talk.month | slice: 0, 3 }} {% endif %}{{ talk.year }}</span>
+          <span>{{ talk.title | escape_once }}</span>
+          {% if talk.location %}<span class="cv-location">{{ talk.location | escape_once }}</span>{% endif %}
         </li>
       {% endfor %}
     </ul>

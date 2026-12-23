@@ -64,12 +64,12 @@
   gap: 0 .5em;
 }
 
-.cv-role > :last-child, .cv-note, .cv-location {
+.cv-role > :not(strong), .cv-note, .cv-location {
   color: var(--cv-muted);
   font-size: .92em;
 }
 
-.cv-role > :last-child, .cv-date, .publication-year {
+.cv-role > :not(strong), .cv-date, .publication-year {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -116,7 +116,7 @@
 
 .cv-reviewers li { display: inline; }
 .cv-reviewers li:not(:last-child)::after { content: "\00a0· "; color: var(--cv-link); font-weight: 700; }
-.cv-talks li { grid-template-columns: 5.7em minmax(0, 1fr) 10em; gap: 0 1em; }
+.cv-talks li { grid-template-columns: 5.7em minmax(0, 1fr) fit-content(42%); gap: 0 1em; }
 .cv-location { text-align: right; }
 .cv-top { display: inline-block; font-size: .9em; }
 
@@ -130,6 +130,14 @@
   #show-publication-citations:checked ~ .publication-list .has-citation .publication-body {
     grid-template-columns: minmax(0, 1fr) 10.2em;
   }
+}
+
+@media (min-width: 50em) and (max-width: 79.99em) {
+  .cv-grants > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+@media (min-width: 80em) {
+  .cv-grants { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2em; }
 }
 
 @media (max-width: 49.99em) {

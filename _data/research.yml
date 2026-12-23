@@ -1,0 +1,121 @@
+grants:
+  - name: RGC-ECS 25309326
+    years: 2027–2029
+    role: Principal Investigator
+    amount: HKD 383,191
+    title: Symmetries in Deep Learning with Applications to Optimization and Communication-Efficient Distributed Learning
+    funder: Hong Kong Research Grants Council
+  - name: RGC-GRF 15305523
+    years: 2023–2025
+    role: Principal Investigator
+    amount: HKD 661,347
+    title: "On differentiable neural networks: generalization, approximation, and applications to nonparametric gradient estimation"
+    funder: Hong Kong Research Grants Council
+  - name: MOST National Key R&D Program
+    role: Co-Investigator
+    title: "Deep Learning-Driven Big Data Association Analysis: Methods, Theories and Applications."
+    funder: Ministry of Science and Technology of the People's Republic of China
+
+honors:
+  - year: 2026
+    name: ICCM Distinguished Paper Award (若琳奖)
+    paper: https://doi.org/10.1214/23-AOS2266
+  - year: 2025
+    name: Best Teacher Award of AMA, The HK PolyU
+    cv_only: true
+  - year: 2024
+    name: Junior Researcher Award Honorable Mention of ICSA China Conference
+  - year: 2024
+    name: John Aitchison Prize in Statistics
+  - year: 2023
+    name: Itarle Scholarship
+  - year: 2017
+    name: National Scholarship, China
+  - year: 2016
+    name: 1st Prize in The Chinese Mathematics Competitions
+  - year: 2015
+    name: 1st Prize in The Chinese Mathematics Competitions
+
+talks:
+  - year: 2026
+    month: July
+    title: Joint Conference on Statistics and Data Science in China 2026
+    location: Guiyang, China
+  - year: 2026
+    month: June
+    title: Institute of Mathematical Statistics Asia Pacific Rim Meeting 2026
+    location: Hong Kong SAR, China
+  - year: 2026
+    month: May
+    title: International Conference on Frontiers of Data Science
+    location: Hangzhou, China
+  - year: 2026
+    month: March
+    title: FBA-APAEM Joint Seminar Series
+    location: Faculty of Business Administration, University of Macau
+  - year: 2025
+    month: December
+    title: Gouxionghui
+  - year: 2025
+    month: August
+    title: Econometrics and Statistics (EcoSta2025)
+    location: Tokyo, Japan
+  - year: 2025
+    month: July
+    title: Joint Conference on Statistics and Data Science in China 2025
+    location: Hangzhou, China
+  - year: 2025
+    month: June
+    title: ICSA China Conference
+    location: Zhuhai, China
+  - year: 2024
+    month: November
+    title: 13th National Conference on Probability and Statistics
+    location: Xiamen, China
+  - year: 2024
+    month: August
+    title: Math Machine Learning Seminar (Online)
+    location: MPI MIS + UCLA
+  - year: 2024
+    month: July
+    title: Joint Conference on Statistics and Data Science in China 2024
+    location: Kunming, China
+  - year: 2024
+    title: ICSA China Conference
+    location: Wuhan, China
+  - year: 2024
+    month: April
+    title: 2nd China Youth Statistician Forum
+    location: Xuzhou, China
+  - year: 2024
+    month: April
+    title: School of STAT, ECNU
+    location: Shanghai, China
+  - year: 2024
+    month: January
+    title: IMS-APRM 2024
+    location: Melbourne, Australia
+  - year: 2023
+    month: December
+    title: Symposium on Data Science and Risk Analytics 2023 cum CUHK 60th Anniversary Alumni Homecoming
+    location: Hong Kong SAR, China
+  - year: 2023
+    month: December
+    title: 9th National Forum for Young Statisticians at SUFE
+    location: Shanghai, China
+  - year: 2023
+    month: August
+    title: EcoSta 2023
+    location: Tokyo, Japan
+  - year: 2023
+    month: July
+    title: JCSDS 2023
+    location: Beijing, China
+  - year: 2023
+    month: July
+    title: ICSA International
+    location: Hong Kong SAR, China
+  - year: 2023
+    month: June
+    title: ICSA China
+    location: Chengdu, China
