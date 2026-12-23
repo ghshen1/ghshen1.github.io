@@ -17,7 +17,7 @@
   {% endif %}
 {% endif %}
 <li{% if citation != empty %} class="has-citation"{% endif %}>
-  <span class="publication-year">{{ post.publication_year | default: year }}</span>
+  <span class="publication-year{% if include.cv and include.first_in_year == false %} cv-repeat{% endif %}">{{ post.publication_year | default: year }}</span>
   <div class="publication-body">
     <span class="publication-brief">
       {% if paper != empty %}<a href="{{ paper | escape_once }}">{{ title }}</a>{% else %}{{ title }}{% endif %}
@@ -37,6 +37,7 @@
         {% if pdf != empty %}<a class="publication-resource" href="{{ pdf | escape_once }}" aria-label="PDF: {{ title }}">PDF</a>{% endif %}
         {% if code != empty %}<a class="publication-resource" href="{{ code | escape_once }}" aria-label="Code: {{ title }}">Code</a>{% endif %}
         {% if github != empty %}<a class="publication-resource" href="{{ github | escape_once }}" aria-label="GitHub: {{ title }}">GitHub</a>{% endif %}
+        {% if include.cv and post.url %}<a class="publication-resource publication-paper" rel="permalink" href="{{ base_path }}{{ post.url }}" aria-label="Details: {{ title }}">Details</a>{% endif %}
       </span>
     {% endif %}
     {% if post.abstract %}<details><summary>Abstract</summary>{{ post.abstract }}</details>{% endif %}
