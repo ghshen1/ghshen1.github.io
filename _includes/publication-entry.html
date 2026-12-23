@@ -22,7 +22,7 @@
     <span class="publication-brief">
       {% if paper != empty %}<a href="{{ paper | escape_once }}">{{ title }}</a>{% else %}{{ title }}{% endif %}
       {% if venue %}
-        <span class="publication-venue"> · <i>{{ venue | escape_once }}</i></span>
+        <span class="publication-venue"> · <i>{{ venue | escape_once }}</i>{% if post.presentation %} · <strong>{{ post.presentation | escape_once }}</strong>{% endif %}</span>
       {% endif %}
     </span>
     {% if citation != empty %}

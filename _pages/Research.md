@@ -3,12 +3,23 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+accepted_papers:
+  - title: "Suppress or Relearn? Feature Geometry for Robustness to Spurious Correlations"
+    publication_year: 2027
+    venue: International Conference on Learning Representations (ICLR)
+    citation: >-
+      Ruizhi Deng and Guohao Shen (2027).
+      “Suppress or Relearn? Feature Geometry for Robustness to Spurious Correlations.”
+      <i>International Conference on Learning Representations (ICLR)</i>. Accepted.
 ---
 <div class="publication-index">
   <input type="checkbox" id="show-publication-citations" aria-controls="publication-list">
   <label for="show-publication-citations">Show full citations</label>
   <p class="publication-key"><sup>#</sup> Equal contribution. <sup>*</sup> Corresponding author.</p>
   <ul id="publication-list" class="publication-list">
+    {% for post in page.accepted_papers %}
+      {% include publication-entry.html %}
+    {% endfor %}
     {% for post in site.publications reversed %}
       {% include publication-entry.html %}
     {% endfor %}
